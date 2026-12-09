@@ -112,7 +112,7 @@ class DatabaseSeeder extends Seeder
         Experience::truncate();
 
         $rows = [
-            ['work', 'Founder & Chief Onco Surgeon', 'Angel Multispeciality & Cancer Care Hospital', 'Gwalior', '2024 - Present', 'Leading comprehensive cancer care: surgery, chemotherapy coordination and follow-up under one roof.', true],
+            ['work', 'Founder & Chief Onco Surgeon', 'Angel Multispeciality & Cancer Care Hospital', 'Gwalior', '2026 - Present', 'Leading comprehensive cancer care: surgery, chemotherapy coordination and follow-up under one roof.', true],
             ['work', 'Senior Consultant, Surgical Oncology', 'Apollo Hospital (Apollo Spectra)', 'Gwalior', '2022 - 2026', 'Consultant onco surgeon handling head & neck, breast, GI, gynaecological and thoracic cancers.', false],
             ['work', 'Former Professor, Surgical Oncology', 'Cancer Hospital & Research Institute', 'Gwalior', '2021 - 2022', 'Teaching faculty and surgical oncologist at one of central India\'s leading cancer institutes.', false],
             ['work', 'Consultant Surgical Oncologist', 'Regency Hospital', 'Kanpur', '2018 - 2021', 'Consultant onco surgeon at a leading multi-super-speciality hospital in Uttar Pradesh.', false],
