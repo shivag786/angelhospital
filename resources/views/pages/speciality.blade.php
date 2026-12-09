@@ -53,8 +53,8 @@
                 <h4 class="mt-5 mb-4" data-aos="fade-up"><i class="fa-solid fa-route text-accent me-2"></i>Your Treatment Journey</h4>
                 <div class="row g-3" data-aos="fade-up">
                     @foreach([['fa-comments', 'Consultation', 'Detailed history, examination and review of reports.'], ['fa-vial-circle-check', 'Diagnosis', 'Biopsy, imaging and staging to know the exact extent.'], ['fa-clipboard-list', 'Treatment Plan', 'A personalised plan explained clearly to the family.'], ['fa-heart-circle-check', 'Treatment & Follow-up', 'Surgery or therapy with regular follow-up care.']] as [$ic, $t, $d])
-                        <div class="col-md-6 col-xl-3">
-                            <div class="quick-card text-center p-4">
+                        <div class="col-6 col-xl-3">
+                            <div class="quick-card text-center">
                                 <div class="ic mx-auto"><i class="fa-solid {{ $ic }}"></i></div>
                                 <h6>{{ $loop->iteration }}. {{ $t }}</h6>
                                 <p class="mb-0 small">{{ $d }}</p>

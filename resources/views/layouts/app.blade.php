@@ -17,7 +17,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=4" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=7" rel="stylesheet">
     @stack('styles')
 </head>
 <body>

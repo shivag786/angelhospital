@@ -528,3 +528,170 @@ a:hover { color: var(--accent); }
     .brand-text strong { font-size: 1rem; }
     .trust-row { gap: 22px; }
 }
+
+/* ==========================================================
+   Mobile & tablet refinements
+   ========================================================== */
+.prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (min-width: 768px) { .prose table { display: table; } }
+img, iframe { max-width: 100%; }
+
+@media (max-width: 991.98px) {
+    .hero h1 { font-size: clamp(2.3rem, 7vw, 3.4rem); }
+    .page-header { padding-bottom: 60px; }
+    .stats-band { padding: 44px 28px; }
+    .pre-footer .box .btn { flex: 1 1 auto; }
+    .nav-wrap .navbar-collapse .btn-accent { width: 100%; margin-top: 8px; }
+    .main-nav .nav-link { padding: 11px 14px !important; }
+    .about-img-wrap { max-width: 440px; margin: 0 auto; }
+}
+
+@media (max-width: 767.98px) {
+    body { font-size: 15px; padding-bottom: 86px; }
+    .container { padding-left: 18px; padding-right: 18px; }
+    .section { padding: 60px 0; }
+    .section-sm { padding: 44px 0; }
+    .section-title { font-size: clamp(1.6rem, 6.6vw, 2.1rem); }
+    .section-lead { font-size: .97rem; }
+    .eyebrow { font-size: .72rem; margin-bottom: 12px; }
+    .btn-lg { padding: .85rem 1.4rem; font-size: .95rem; }
+
+    /* nav */
+    .nav-wrap { padding: 10px 0; }
+    .main-nav { padding: 8px 10px 8px 12px; border-radius: 16px; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 12px; }
+    .brand-text small { font-size: .58rem; }
+
+    /* hero */
+    .hero { padding: 16px 0 50px; }
+    .hero-chip { font-size: .78rem; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(2.05rem, 9.4vw, 2.7rem); margin-bottom: 14px; }
+    .hero .lead { font-size: 1rem; margin-bottom: 24px; }
+    .hero .d-flex.flex-wrap > .btn { width: 100%; }
+    .trust-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 30px; padding-top: 22px; }
+    .trust-row div strong { font-size: 1.5rem; }
+    .trust-row div span { font-size: .74rem; line-height: 1.3; display: block; }
+    .hero-visual { margin-top: 10px; max-width: 330px; padding: 16px 0 16px 16px; }
+    .hero-blob { left: 16px; }
+    .name-card { padding: 12px 14px; gap: 10px; border-radius: 16px; }
+    .name-card .ic { width: 38px; height: 38px; border-radius: 11px; font-size: .95rem; }
+    .name-card strong { font-size: .9rem; }
+
+    .marquee { padding: 15px 0; }
+    .marquee a { font-size: 1rem; gap: 30px; }
+    .marquee-track { gap: 30px; }
+
+    .info-bar { border-radius: 20px; }
+    .info-bar .col-item { padding: 20px; gap: 14px; }
+    .info-bar .ic { width: 46px; height: 46px; border-radius: 14px; font-size: 1.1rem; }
+
+    /* about */
+    .about-img-wrap { padding: 0 0 26px 18px; max-width: 340px; }
+    .about-img-wrap::after { display: none; }
+    .exp-badge { padding: 14px 16px; border-radius: 16px; }
+    .exp-badge strong { font-size: 2.1rem; }
+    .inst-cards { grid-template-columns: 1fr; gap: 8px; margin: 22px 0; }
+    .inst-card { display: grid; grid-template-columns: 38px 1fr; column-gap: 12px; align-items: center; padding: 12px 14px; }
+    .inst-card i { grid-row: span 2; margin: 0; width: 38px; height: 38px; border-radius: 10px; background: var(--accent-soft); display: grid; place-items: center; font-size: 1rem; }
+
+    /* cards & grids */
+    .bento { gap: 14px; }
+    .spec-card { padding: 22px 20px; }
+    .spec-card .ic { width: 50px; height: 50px; border-radius: 14px; font-size: 1.25rem; margin-bottom: 16px; }
+    .spec-card .go { width: 36px; height: 36px; right: 18px; top: 18px; }
+    .bento .spec-card.big { padding: 26px 22px; }
+    .bento .spec-card.big h5 { font-size: 1.45rem; }
+    .bento .spec-card.big p { font-size: .92rem; }
+    .stats-band { padding: 34px 18px; border-radius: 24px; }
+    .stat .count { font-size: 2.3rem; }
+    .stat .ic { margin-bottom: 8px; }
+    .step-card { padding: 24px 20px; }
+    .step-card .n { font-size: 3rem; }
+    .journey { gap: 12px; }
+    .journey-step { padding: 20px; display: grid; grid-template-columns: 44px 1fr; column-gap: 14px; }
+    .journey-step .dot { width: 44px; height: 44px; margin: 0; grid-row: span 3; font-size: 1rem; }
+    .why-item { padding: 18px; gap: 14px; }
+    .warning-signs { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .sign { padding: 18px 12px; }
+    .sign i { width: 46px; height: 46px; font-size: 1.1rem; margin-bottom: 10px; }
+    .sign h6 { font-size: .84rem; }
+    .myth-card .myth, .myth-card .fact { padding: 18px 20px; }
+    .quick-card { padding: 20px 16px; }
+    .quick-card .ic { width: 46px; height: 46px; font-size: 1.1rem; margin-bottom: 12px; }
+    .quick-card h5, .quick-card h6 { font-size: .98rem; }
+    .testi-card { padding: 26px 22px; }
+    .testi-card p { font-size: .96rem; }
+    .faq .accordion-button { padding: 16px 18px; font-size: .94rem; gap: 10px; }
+    .faq .accordion-body { padding: 0 18px 18px; }
+    .info-tile { margin-bottom: 16px; }
+    .info-tile .ic { width: 46px; height: 46px; }
+
+    /* forms */
+    .form-card { padding: 24px 18px; border-radius: 22px; }
+    .form-control, .form-select { font-size: 16px; } /* stops iOS zoom on focus */
+
+    /* page headers */
+    .page-header { padding-top: 124px; padding-bottom: 46px; margin-top: -80px; }
+    .page-header h1 { font-size: clamp(1.9rem, 8vw, 2.4rem); }
+    .page-header .eyebrow { font-size: .68rem; }
+    .detail-hero-ic { width: 60px; height: 60px; border-radius: 18px; font-size: 1.6rem; }
+    .side-card { padding: 22px 18px; border-radius: 22px; }
+
+    /* blog */
+    .article-card .cover { height: 140px; }
+    .article-card .body { padding: 20px; }
+    .featured-article .cover { min-height: 170px; height: 170px; }
+    .featured-article .cover i { font-size: 4rem; }
+    .featured-article h2 { font-size: 1.4rem; }
+    .filter-pills { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; }
+    .filter-pills::-webkit-scrollbar { display: none; }
+    .filter-pills a { white-space: nowrap; padding: 8px 14px; }
+    .prose { font-size: 1rem; }
+    .prose h3 { font-size: 1.25rem; }
+    .guide-ic { width: 46px; height: 46px; font-size: 1.1rem; }
+
+    /* contact */
+    .map-wrap iframe { height: 300px; }
+
+    /* pre-footer & footer */
+    .pre-footer { margin-bottom: -80px; }
+    .pre-footer .box { padding: 32px 22px; border-radius: 26px; }
+    .pre-footer .box .btn { width: 100%; }
+    .footer { padding-top: 130px; }
+    .footer .row { row-gap: 2rem !important; }
+    .footer-bottom { text-align: center; }
+    .footer-giant { margin-top: 30px; }
+
+    /* floating buttons */
+    .float-actions { bottom: 92px; right: 12px; gap: 10px; }
+    .float-actions a { width: 46px; height: 46px; border-radius: 14px; font-size: 1.15rem; }
+}
+
+@media (max-width: 380px) {
+    .brand-text small { display: none; }
+    .trust-row div strong { font-size: 1.3rem; }
+    .hero h1 { font-size: 1.95rem; }
+    .mobile-bar a { font-size: .64rem; }
+}
+
+@media (max-width: 767.98px) {
+    /* compact 2-up speciality tiles on phones */
+    .bento { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .bento .spec-card.big { grid-column: 1 / -1; }
+    .bento .spec-card:not(.big) { padding: 18px 16px; }
+    .bento .spec-card:not(.big) p, .bento .spec-card:not(.big) .hi { display: none; }
+    .bento .spec-card:not(.big) h5 { font-size: .95rem; line-height: 1.3; margin: 0; }
+    .bento .spec-card:not(.big) .ic { width: 44px; height: 44px; font-size: 1.1rem; margin-bottom: 14px; }
+    .bento .spec-card:not(.big) .go { width: 30px; height: 30px; font-size: .75rem; right: 12px; top: 12px; }
+    /* steps: icon left */
+    .step-card { display: grid; grid-template-columns: 48px 1fr; column-gap: 14px; }
+    .step-card .ic { width: 48px; height: 48px; margin: 0; grid-row: span 2; font-size: 1.1rem; }
+    .step-card h5 { font-size: 1.02rem; margin-bottom: 4px; }
+    .step-card p { font-size: .88rem; }
+    .step-card .n { font-size: 2.2rem; right: 14px; top: 10px; }
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 { font-family: var(--font-head); font-weight: 800; letter-spacing: -.02em; }
+@media (max-width: 767.98px) {
+    .bento .spec-card.big p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+}

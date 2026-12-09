@@ -14,7 +14,7 @@
                 ['fa-brands fa-whatsapp', 'WhatsApp', 'Chat with our care team', 'https://wa.me/' . $h['whatsapp']],
                 ['fa-envelope', 'Email', $h['email'], 'mailto:' . $h['email']],
             ] as [$ic, $t, $v, $link])
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="{{ $loop->index * 80 }}">
+                <div class="{{ $loop->first || $loop->last ? 'col-12' : 'col-6' }} col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="{{ $loop->index * 80 }}">
                     <div class="quick-card text-center">
                         <div class="ic mx-auto"><i class="{{ str_starts_with($ic, 'fa-brands') ? $ic : 'fa-solid ' . $ic }}"></i></div>
                         <h5>{{ $t }}</h5>
