@@ -695,3 +695,10 @@ img, iframe { max-width: 100%; }
 @media (max-width: 767.98px) {
     .bento .spec-card.big p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 }
+
+/* ---------- Never allow sideways scrolling on small screens ---------- */
+html { overflow-x: clip; }  /* clip (not hidden) keeps the sticky navbar working */
+.marquee-wrap { overflow: hidden; padding: 24px 0; margin: -24px 0; }
+@media (max-width: 767.98px) {
+    .row.g-5, .row.gx-5 { --bs-gutter-x: 1.5rem; }
+}

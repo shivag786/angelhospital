@@ -50,6 +50,7 @@
 </section>
 
 {{-- ================= MARQUEE ================= --}}
+<div class="marquee-wrap">
 <div class="marquee" aria-label="Specialities">
     <div class="marquee-track">
         @foreach([1, 2] as $_)
@@ -58,6 +59,7 @@
             @endforeach
         @endforeach
     </div>
+</div>
 </div>
 
 {{-- ================= INFO BAR ================= --}}

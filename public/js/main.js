@@ -16,6 +16,11 @@ document.addEventListener('DOMContentLoaded', () => {
     onScroll();
 
     // Scroll animations
+    // On phones, sideways slide-ins push content off-screen before they animate; use fade-up instead.
+    if (window.innerWidth < 992) {
+        document.querySelectorAll('[data-aos^="fade-left"], [data-aos^="fade-right"], [data-aos^="zoom"], [data-aos^="flip"]')
+            .forEach((el) => el.setAttribute('data-aos', 'fade-up'));
+    }
     if (window.AOS) AOS.init({ duration: 800, once: true, offset: 60, easing: 'ease-out-cubic' });
 
     // Animated counters
