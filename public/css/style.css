@@ -82,8 +82,8 @@ a:hover { color: var(--accent); }
 .brand-mark { width: 46px; height: 46px; border-radius: 14px; flex-shrink: 0; background: var(--primary); display: grid; place-items: center; position: relative; }
 .brand-mark .am { font-family: var(--font-head); font-weight: 800; font-size: .98rem; color: #fff; letter-spacing: -.5px; }
 .brand-mark .cross { position: absolute; top: -5px; right: -5px; width: 18px; height: 18px; border-radius: 6px; background: var(--accent); color: #fff; font-size: .55rem; display: grid; place-items: center; border: 2px solid #fff; }
-.brand-text strong { display: block; font-family: var(--font-head); font-size: 1.1rem; color: var(--primary); line-height: 1.1; font-weight: 800; letter-spacing: -.02em; }
-.brand-text small { display: block; font-size: .66rem; color: var(--muted); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.brand-text strong { display: block; font-family: var(--font-head); font-size: 1rem; color: var(--primary); line-height: 1.15; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; }
+.brand-text small { display: block; font-size: .7rem; color: var(--accent); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; margin-top: 2px; }
 .main-nav .nav-link { color: var(--ink); font-weight: 500; padding: 9px 16px !important; border-radius: 12px; font-size: .95rem; }
 .main-nav .nav-link:hover { background: var(--bg-soft); color: var(--primary); }
 .main-nav .nav-link.active { background: var(--secondary-soft); color: var(--secondary); font-weight: 600; }
@@ -514,6 +514,9 @@ a:hover { color: var(--accent); }
 @media (max-width: 1199.98px) {
     .bento { grid-template-columns: repeat(3, 1fr); }
     .nav-call { display: none; }
+    .brand-text strong { font-size: .86rem; }
+    .brand-text small { font-size: .6rem; }
+    .main-nav .nav-link { padding: 9px 11px !important; }
 }
 @media (max-width: 991.98px) {
     .section { padding: 80px 0; }
@@ -553,7 +556,7 @@ a:hover { color: var(--accent); }
     .about-img-wrap { padding: 0 0 30px 20px; }
     .exp-badge { right: 0; }
     .cta-banner { padding: 32px 24px; text-align: center; }
-    .brand-text strong { font-size: 1rem; }
+    .brand-text strong { font-size: .88rem; }
     .trust-row { gap: 22px; }
 }
 
@@ -696,7 +699,8 @@ img, iframe { max-width: 100%; }
 }
 
 @media (max-width: 380px) {
-    .brand-text small { display: none; }
+    .brand-text strong { font-size: .74rem; }
+    .brand-text small { font-size: .52rem; letter-spacing: .1em; }
     .trust-row div strong { font-size: 1.3rem; }
     .hero h1 { font-size: 1.95rem; }
     .mobile-bar a { font-size: .64rem; }
