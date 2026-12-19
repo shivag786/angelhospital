@@ -10,6 +10,7 @@ use Illuminate\Support\Facades\Route;
 // Public website
 Route::controller(PageController::class)->group(function () {
     Route::get('/', 'home')->name('home');
+    Route::get('/about-us', 'aboutHospital')->name('about-hospital');
     Route::get('/about-dr-vinod-mudgal', 'about')->name('about');
     Route::get('/specialities', 'specialities')->name('specialities');
     Route::get('/specialities/{speciality}', 'speciality')->name('speciality');

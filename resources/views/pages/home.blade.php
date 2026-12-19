@@ -92,6 +92,66 @@
     </div>
 </section>
 
+{{-- ================= OUR HOSPITAL ================= --}}
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="hospital-photo">
+                    <img src="{{ asset($h['building_photo']) }}" alt="{{ $h['name'] }}, Central Jail Road, Gwalior" loading="lazy">
+                    <div class="est-badge"><i class="fa-regular fa-calendar"></i><div><span>Established</span><strong>{{ $h['established'] }}</strong></div></div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <span class="eyebrow">Our hospital</span>
+                <h2 class="section-title">Our journey <span>begins</span></h2>
+                <p class="text-muted-c">
+                    {{ $h['name'] }}, Gwalior, opened its doors on <strong class="text-primary-c">{{ $h['established'] }}</strong>,
+                    established with a vision to provide quality multispeciality healthcare, advanced surgical facilities
+                    and comprehensive cancer care with compassion and dedication.
+                </p>
+                <p class="text-muted-c">{{ $h['about'][0] }}</p>
+                <div class="row g-3 mt-2">
+                    @foreach($h['achievements'] as $a)
+                        <div class="col-6">
+                            <div class="achieve-card {{ $loop->even ? 'alt' : '' }}">
+                                <strong data-count="{{ $a['count'] }}" data-suffix="{{ $a['suffix'] }}">{{ number_format($a['count']) }}{{ $a['suffix'] }}</strong>
+                                <span>{{ $a['label'] }}</span>
+                            </div>
+                        </div>
+                    @endforeach
+                </div>
+                <a href="{{ route('about-hospital') }}" class="btn btn-primary-c mt-4">About Our Hospital <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+            </div>
+        </div>
+
+        <div class="mt-5 pt-4">@include('partials.hospital-videos')</div>
+    </div>
+</section>
+
+{{-- ================= FACILITIES ================= --}}
+<section class="section bg-soft">
+    <div class="container">
+        <div class="row align-items-end mb-5 g-4">
+            <div class="col-lg-7" data-aos="fade-up">
+                <span class="eyebrow">Hospital infrastructure</span>
+                <h2 class="section-title mb-0">Our hospital <span>facilities</span></h2>
+            </div>
+            <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                <p class="text-muted-c mb-3">Modern medical infrastructure, specialised surgical facilities and compassionate patient care under one roof.</p>
+                <a href="{{ route('about-hospital') }}#infrastructure" class="fw-bold">Explore our infrastructure &rarr;</a>
+            </div>
+        </div>
+        <div class="row g-4 justify-content-center">
+            @foreach($h['facilities'] as $f)
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="{{ ($loop->index % 3) * 80 }}">
+                    <div class="quick-card"><div class="ic"><i class="fa-solid {{ $f['icon'] }}"></i></div><h5>{{ $f['title'] }}</h5><p class="mb-0">{{ $f['text'] }}</p></div>
+                </div>
+            @endforeach
+        </div>
+    </div>
+</section>
+
 {{-- ================= ABOUT DOCTOR ================= --}}
 <section class="section">
     <div class="container">
@@ -158,9 +218,10 @@
     <div class="container">
         <div class="stats-band" data-aos="fade-up">
             <div class="row g-4">
+                @foreach($h['achievements'] as $a)
+                    <div class="col-6 col-md-3"><div class="stat"><div class="ic"><i class="fa-solid {{ $a['icon'] }}"></i></div><div class="count" data-count="{{ $a['count'] }}" data-suffix="{{ $a['suffix'] }}">{{ number_format($a['count']) }}{{ $a['suffix'] }}</div><p>{{ $a['label'] }}</p></div></div>
+                @endforeach
                 <div class="col-6 col-md-3"><div class="stat"><div class="ic"><i class="fa-solid fa-calendar-days"></i></div><div class="count" data-count="{{ $h['doctor']['experience_years'] }}" data-suffix="+">0</div><p>Years of experience</p></div></div>
-                <div class="col-6 col-md-3"><div class="stat"><div class="ic"><i class="fa-solid fa-layer-group"></i></div><div class="count" data-count="{{ $specialities->count() }}">0</div><p>Cancer specialities</p></div></div>
-                <div class="col-6 col-md-3"><div class="stat"><div class="ic"><i class="fa-solid fa-building-columns"></i></div><div class="count" data-count="6">0</div><p>Renowned institutions</p></div></div>
                 <div class="col-6 col-md-3"><div class="stat"><div class="ic"><i class="fa-solid fa-clock"></i></div><div class="count" data-count="24" data-suffix="x7">0</div><p>Patient support</p></div></div>
             </div>
         </div>
@@ -225,20 +286,17 @@
     <div class="container">
         <div class="row g-5 align-items-center mb-5 pb-4">
             <div class="col-lg-5" data-aos="fade-right">
-                <span class="eyebrow">Why Angel Hospital</span>
-                <h2 class="section-title">Care that is expert, honest and <span>close to home</span></h2>
-                <p class="text-muted-c">Patients from Gwalior, Morena, Bhind, Datia, Shivpuri and beyond no longer need to travel to metro cities for high-quality cancer surgery.</p>
+                <span class="eyebrow">Why choose us</span>
+                <h2 class="section-title">Why choose <span>Angel Hospital?</span></h2>
+                <p class="text-muted-c">{{ $h['mission'] }}</p>
+                <p class="text-muted-c">Patients from Gwalior, Morena, Bhind, Datia, Shivpuri and beyond no longer need to travel to metro cities for advanced surgical and cancer care.</p>
+                <a href="{{ route('about-hospital') }}#patient-care" class="fw-bold">Our approach to patient care &rarr;</a>
             </div>
             <div class="col-lg-7">
                 <div class="row g-3">
-                    @foreach([
-                        ['fa-user-graduate', 'Super-Specialist Surgeon', 'MCh Surgical Oncology from a top national cancer institute.'],
-                        ['fa-people-group', 'Personal Attention', 'Your case is handled directly by the senior surgeon.'],
-                        ['fa-book-medical', 'Evidence-Based Protocols', 'Plans follow established national and international guidelines.'],
-                        ['fa-indian-rupee-sign', 'Transparent & Affordable', 'Clear treatment plans and cost estimates, with no surprises.'],
-                    ] as [$icon, $title, $text])
-                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="{{ $loop->index * 70 }}">
-                            <div class="why-item"><div class="ic"><i class="fa-solid {{ $icon }}"></i></div><div><h6>{{ $title }}</h6><p>{{ $text }}</p></div></div>
+                    @foreach($h['why_choose'] as $w)
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="{{ ($loop->index % 4) * 70 }}">
+                            <div class="why-item"><div class="ic"><i class="fa-solid {{ $w['icon'] }}"></i></div><div><h6 class="mb-0">{{ $w['text'] }}</h6></div></div>
                         </div>
                     @endforeach
                 </div>

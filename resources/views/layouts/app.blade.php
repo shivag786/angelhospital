@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Best Cancer Hospital in Gwalior') | {{ $h['short_name'] }}</title>
-    <meta name="description" content="@yield('meta_description', 'Angel Multispeciality & Cancer Care Hospital, Gwalior. Advanced cancer surgery and chemotherapy by Dr. Vinod Kumar Mudgal, MCh Surgical Oncology (Cancer Institute WIA, Adyar), with 14+ years of experience.')">
+    <meta name="description" content="@yield('meta_description', 'Angel Multispeciality & Cancer Hospital, Gwalior: ICU, emergency, trauma & burn unit, modular operation theatre and comprehensive surgical cancer care under one roof.')">
     <meta name="theme-color" content="#1b2559">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='4' y='4' width='92' height='92' rx='26' fill='%231b2559'/><path d='M42 22h16v20h20v16H58v20H42V58H22V42h20z' fill='%23ff6b5e'/></svg>">
 
@@ -17,7 +17,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=8" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=10" rel="stylesheet">
     @stack('styles')
 </head>
 <body>
@@ -50,15 +50,25 @@
             <div class="collapse navbar-collapse" id="nav">
                 <ul class="navbar-nav mx-auto gap-1">
                     <li class="nav-item"><a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Home</a></li>
-                    <li class="nav-item"><a class="nav-link {{ request()->routeIs('about') ? 'active' : '' }}" href="{{ route('about') }}">About Doctor</a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle {{ request()->routeIs('speciality*') ? 'active' : '' }}" href="{{ route('specialities') }}" data-bs-toggle="dropdown">Treatments</a>
+                        <a class="nav-link dropdown-toggle {{ request()->routeIs('about', 'about-hospital') ? 'active' : '' }}" href="{{ route('about-hospital') }}" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu dropdown-simple">
+                            <li><a class="dropdown-item" href="{{ route('about-hospital') }}"><i class="fa-solid fa-hospital"></i> About the Hospital</a></li>
+                            <li><a class="dropdown-item" href="{{ route('about-hospital') }}#infrastructure"><i class="fa-solid fa-bed-pulse"></i> Hospital Infrastructure</a></li>
+                            <li><a class="dropdown-item" href="{{ route('about-hospital') }}#achievements"><i class="fa-solid fa-trophy"></i> Our Achievements</a></li>
+                            <li><a class="dropdown-item" href="{{ route('about-hospital') }}#patient-care"><i class="fa-solid fa-hand-holding-medical"></i> Patient Care &amp; Rehabilitation</a></li>
+                            <li><a class="dropdown-item" href="{{ route('about') }}"><i class="fa-solid fa-user-doctor"></i> About Doctor</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle {{ request()->routeIs('speciality*') ? 'active' : '' }}" href="{{ route('specialities') }}" data-bs-toggle="dropdown">Cancer Care</a>
                         <ul class="dropdown-menu">
                             @foreach($navSpecialities as $s)
                                 <li><a class="dropdown-item" href="{{ route('speciality', $s) }}"><i class="fa-solid {{ $s->icon }}"></i> {{ $s->name }}</a></li>
                             @endforeach
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item fw-semibold" href="{{ route('specialities') }}"><i class="fa-solid fa-grip"></i> View all specialities</a></li>
+                            <li><a class="dropdown-item fw-semibold" href="{{ route('about-hospital') }}#surgical-specialities"><i class="fa-solid fa-kit-medical"></i> Surgical Specialities</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
@@ -109,7 +119,8 @@
         <div class="row g-5">
             <div class="col-lg-4 col-md-6">
                 <a href="{{ route('home') }}" class="brand mb-3">@include('partials.logo')</a>
-                <p class="mt-3">{{ $h['name'] }}: comprehensive, compassionate cancer care in Gwalior, led by {{ $h['doctor']['name'] }}, {{ $h['doctor']['degrees'] }}.</p>
+                <p class="mt-3">{{ $h['name'] }}, Gwalior: multispeciality healthcare, advanced surgical treatment and comprehensive cancer care under one roof.</p>
+                <p class="fw-semibold mb-2">{{ $h['tagline'] }}</p>
                 <p class="hi small mb-3">{{ $h['name_hi'] }}</p>
                 <div class="social">
                     <a href="{{ $h['social']['facebook'] }}" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -122,6 +133,7 @@
                 <h5>Quick Links</h5>
                 <ul>
                     <li><a href="{{ route('home') }}"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
+                    <li><a href="{{ route('about-hospital') }}"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
                     <li><a href="{{ route('about') }}"><i class="fa-solid fa-chevron-right"></i>About Doctor</a></li>
                     <li><a href="{{ route('specialities') }}"><i class="fa-solid fa-chevron-right"></i>Specialities</a></li>
                     <li><a href="{{ route('appointment') }}"><i class="fa-solid fa-chevron-right"></i>Appointment</a></li>
@@ -183,7 +195,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="{{ asset('js/main.js') }}?v=4"></script>
+<script src="{{ asset('js/main.js') }}?v=5"></script>
 @stack('scripts')
 </body>
 </html>

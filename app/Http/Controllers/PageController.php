@@ -22,6 +22,11 @@ class PageController extends Controller
         ]);
     }
 
+    public function aboutHospital()
+    {
+        return view('pages.about-hospital');
+    }
+
     public function about()
     {
         $experiences = Experience::orderBy('sort_order')->get()->groupBy('type');

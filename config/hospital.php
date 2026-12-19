@@ -9,10 +9,11 @@
 */
 
 return [
-    'name' => 'Angel Multispeciality & Cancer Care Hospital',
+    'name' => 'Angel Multispeciality & Cancer Hospital',
     'short_name' => 'Angel Hospital',
-    'name_hi' => 'एंजल मल्टीस्पेशलिटी एण्ड कैंसर केयर हॉस्पिटल',
-    'tagline' => 'Advanced Cancer Care, Delivered with Compassion',
+    'name_hi' => 'एंजल मल्टीस्पेशलिटी एण्ड कैंसर हॉस्पिटल',
+    'tagline' => 'Your Health. Our Commitment.',
+    'website' => 'angelhospital.com',
 
     'doctor' => [
         'name' => 'Dr. Vinod Kumar Mudgal',
@@ -23,6 +24,64 @@ return [
         'reg_no' => 'MP-9753',
         // Drop a portrait at public/images/doctor.jpg and it will be used automatically.
         'photo' => 'images/doctor.jpg',
+    ],
+
+    'established' => '19 September 2024',
+    'building_photo' => 'images/hospital-building.jpg',
+    'videos' => ['videos/hospital-tour-1.mp4', 'videos/hospital-tour-2.mp4'],
+
+    // Homepage achievement highlights.
+    'achievements' => [
+        ['icon' => 'fa-user-doctor', 'count' => 250, 'suffix' => '+', 'label' => 'Successful surgical procedures'],
+        ['icon' => 'fa-ribbon', 'count' => 1000, 'suffix' => '+', 'label' => 'Cancer patients cared for'],
+    ],
+
+    // ---------- Hospital content (from the website content draft) ----------
+    'about' => [
+        'Angel Multispeciality & Cancer Hospital, Gwalior, is dedicated to providing comprehensive healthcare services with a focus on advanced surgical treatment, cancer care and patient-centred medical services. Our hospital brings together modern medical infrastructure, specialised surgical facilities and compassionate patient care under one roof.',
+        'We strive to provide quality healthcare through a combination of advanced technology, surgical expertise, dedicated medical professionals and personalised attention to every patient. Our mission is to make comprehensive and specialised healthcare accessible to patients with a commitment to safety, trust and excellence.',
+    ],
+
+    'mission' => 'To deliver quality and affordable healthcare through advanced medical facilities, specialised surgical care and compassionate service.',
+    'vision' => 'To become a trusted centre for multispeciality healthcare and comprehensive cancer care, bringing hope, healing and better healthcare services to every patient.',
+
+    'facilities' => [
+        ['icon' => 'fa-heart-pulse', 'title' => 'Intensive Care Unit (ICU)', 'text' => 'Dedicated critical care facilities with advanced patient monitoring and life-support systems for patients requiring specialised medical attention.'],
+        ['icon' => 'fa-truck-medical', 'title' => 'Emergency Department', 'text' => 'Emergency assessment, medical intervention and stabilisation facilities for patients requiring urgent medical attention.'],
+        ['icon' => 'fa-user-injured', 'title' => 'Trauma & Burn Unit', 'text' => 'Facilities for the assessment and management of traumatic injuries, accident cases and burn injuries.'],
+        ['icon' => 'fa-bed-pulse', 'title' => 'Modular Operation Theatre', 'text' => 'Modern surgical infrastructure designed to support specialised and complex surgical procedures in a controlled sterile environment.'],
+        ['icon' => 'fa-hand-holding-medical', 'title' => 'Cancer Care & Rehabilitation Centre', 'text' => 'Comprehensive surgical cancer care, post-operative support, rehabilitation and guidance for patients throughout their treatment journey.'],
+    ],
+
+    'surgical_specialities' => [
+        ['icon' => 'fa-head-side-cough', 'title' => 'Head & Neck Oncology', 'items' => ['Head and Neck Cancer Surgery', 'Surgical management of head and neck tumours']],
+        ['icon' => 'fa-ribbon', 'title' => 'Breast Surgery', 'items' => ['Breast Cancer Surgery', 'Modified Radical Mastectomy (MRM)', 'Breast Reconstruction Surgery', 'Breast Fibromatosis Surgery']],
+        ['icon' => 'fa-bacteria', 'title' => 'Gastrointestinal & Pancreatic Surgery', 'items' => ['Pancreatic Surgery', 'Rectal Cancer Surgery', 'Gallbladder Cancer Surgery', 'Gallbladder Stone Surgery', 'Liver Resection Surgery']],
+        ['icon' => 'fa-venus', 'title' => 'Gynaecological Surgery', 'items' => ['Ovarian Cyst Surgery', 'Ovarian Tumour Surgery', 'Uterine Cancer Surgery', 'Hysterectomy']],
+        ['icon' => 'fa-droplet', 'title' => 'Urological Surgery', 'items' => ['Kidney Surgery', 'Urinary Bladder Tumour Surgery']],
+        ['icon' => 'fa-bone', 'title' => 'Bone & Soft Tissue Oncology', 'items' => ['Bone Cancer Surgery', 'Soft Tissue Sarcoma Surgery']],
+        ['icon' => 'fa-kit-medical', 'title' => 'Other Multispeciality Surgical Procedures', 'items' => ['Surgical treatment for other medical conditions based on individual patient requirements.']],
+    ],
+
+    'approach' => [
+        ['icon' => 'fa-stethoscope', 'text' => 'Accurate clinical evaluation and diagnosis'],
+        ['icon' => 'fa-clipboard-list', 'text' => 'Individualised treatment planning'],
+        ['icon' => 'fa-bed-pulse', 'text' => 'Advanced surgical care'],
+        ['icon' => 'fa-file-medical', 'text' => 'Pre-operative assessment and preparation'],
+        ['icon' => 'fa-wave-square', 'text' => 'Post-operative monitoring and recovery'],
+        ['icon' => 'fa-person-walking', 'text' => 'Rehabilitation and follow-up care'],
+        ['icon' => 'fa-people-roof', 'text' => 'Compassionate support for patients and families'],
+    ],
+
+    'why_choose' => [
+        ['icon' => 'fa-hospital', 'text' => 'Multispeciality healthcare services under one roof'],
+        ['icon' => 'fa-ribbon', 'text' => 'Dedicated cancer care and surgical facilities'],
+        ['icon' => 'fa-user-doctor', 'text' => 'Experience in complex surgical procedures'],
+        ['icon' => 'fa-bed-pulse', 'text' => 'Modern modular operation theatre'],
+        ['icon' => 'fa-heart-pulse', 'text' => 'ICU and emergency care facilities'],
+        ['icon' => 'fa-user-injured', 'text' => 'Trauma and burn management'],
+        ['icon' => 'fa-notes-medical', 'text' => 'Comprehensive post-operative care'],
+        ['icon' => 'fa-hand-holding-heart', 'text' => 'Patient-focused treatment approach'],
     ],
 
     'phones' => ['7358630599', '7338984542'],

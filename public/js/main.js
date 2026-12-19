@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const dur = 1800;
             const tick = (now) => {
                 const p = Math.min((now - start) / dur, 1);
-                el.textContent = Math.floor(target * (1 - Math.pow(1 - p, 3))) + suffix;
+                el.textContent = Math.floor(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-IN') + suffix;
                 if (p < 1) requestAnimationFrame(tick);
             };
             requestAnimationFrame(tick);
