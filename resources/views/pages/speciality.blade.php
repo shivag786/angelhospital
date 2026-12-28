@@ -9,7 +9,7 @@
         <div class="d-flex align-items-center gap-4 flex-wrap">
             <div class="detail-hero-ic"><i class="fa-solid {{ $speciality->icon }}"></i></div>
             <div>
-                <span class="hi" style="color:#a9e5dd">{{ $speciality->name_hi }}</span>
+                <span class="hi" style="color:#8fe3e8">{{ $speciality->name_hi }}</span>
                 <h1 class="mb-2">{{ $speciality->name }}</h1>
                 <nav aria-label="breadcrumb"><ol class="breadcrumb">
                     <li class="breadcrumb-item"><a href="{{ route('home') }}"><i class="fa-solid fa-house"></i> Home</a></li>

@@ -10,7 +10,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6" data-aos="fade-up">
                 <div class="hero-chip"><b>New</b> Advanced cancer surgery now in Gwalior</div>
-                <h1>Advanced cancer care, <em class="scribble">closer to home<svg viewBox="0 0 300 18" preserveAspectRatio="none"><path d="M3 13 C 80 3, 160 3, 297 10" stroke="#ff6b5e" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em>.</h1>
+                <h1>Advanced cancer care, <em class="scribble">closer to home<svg viewBox="0 0 300 18" preserveAspectRatio="none"><path d="M3 13 C 80 3, 160 3, 297 10" stroke="#e00070" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em>.</h1>
                 <p class="hi-name hi mb-2">{{ $h['name_hi'] }}</p>
                 <p class="lead">
                     Expert surgery and complete treatment for <strong class="text-primary-c" data-typewriter='["head & neck cancer","breast cancer","stomach & GI cancer","gynaecological cancer","lung & chest cancer"]'>head &amp; neck cancer</strong>,

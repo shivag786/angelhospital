@@ -8,12 +8,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=6" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=13" rel="stylesheet">
     <style>
-        body { background: #f4f3f9; font-size: 14.5px; padding-bottom: 0; }
-        .sidebar { width: 250px; position: fixed; top: 0; bottom: 0; left: 0; overflow-y: auto; background: var(--primary-dark); color: #cde5e7; padding: 24px 16px; z-index: 1040; transition: .3s; }
+        body { background: #f0f7fa; font-size: 14.5px; padding-bottom: 0; }
+        .sidebar { width: 250px; position: fixed; top: 0; bottom: 0; left: 0; overflow-y: auto; background: var(--primary-dark); color: #bccfe6; padding: 24px 16px; z-index: 1040; transition: .3s; }
         .sidebar .brand-text strong { color: #fff; }
-        .sidebar .nav-link { color: #b8bddb; border-radius: 12px; padding: 11px 14px; margin-bottom: 4px; display: flex; align-items: center; gap: 12px; }
+        .sidebar .nav-link { color: #bccfe6; border-radius: 12px; padding: 11px 14px; margin-bottom: 4px; display: flex; align-items: center; gap: 12px; }
         .sidebar .nav-link:hover, .sidebar .nav-link.active { background: rgba(255,255,255,.12); color: #fff; }
         .sidebar .nav-link .badge { margin-left: auto; }
         .content { margin-left: 250px; padding: 28px; min-height: 100vh; }

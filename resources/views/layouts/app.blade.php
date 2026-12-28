@@ -7,17 +7,17 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Best Cancer Hospital in Gwalior') | {{ $h['short_name'] }}</title>
     <meta name="description" content="@yield('meta_description', 'Angel Multispeciality & Cancer Hospital, Gwalior: ICU, emergency, trauma & burn unit, modular operation theatre and comprehensive surgical cancer care under one roof.')">
-    <meta name="theme-color" content="#1b2559">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='4' y='4' width='92' height='92' rx='26' fill='%231b2559'/><path d='M42 22h16v20h20v16H58v20H42V58H22V42h20z' fill='%23ff6b5e'/></svg>">
+    <meta name="theme-color" content="#0040a0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='4' y='4' width='92' height='92' rx='26' fill='%230040a0'/><path d='M42 22h16v20h20v16H58v20H42V58H22V42h20z' fill='%23e00070'/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=12" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=13" rel="stylesheet">
     @stack('styles')
 </head>
 <body>

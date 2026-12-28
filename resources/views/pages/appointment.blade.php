@@ -17,7 +17,7 @@
                 </div>
             </div>
             <div class="col-lg-4" data-aos="fade-left">
-                <div class="side-card" style="background:linear-gradient(135deg,#052f37,#0b5d6b)">
+                <div class="side-card" style="background:linear-gradient(135deg,#06285f,#0040a0)">
                     <h5 class="text-white mb-4">Need help booking?</h5>
                     @foreach($h['phones'] as $p)
                         <div class="info-tile"><div class="ic"><i class="fa-solid fa-phone"></i></div>

@@ -8,7 +8,7 @@
     <div class="container position-relative" style="z-index:1;max-width:900px">
         <span class="eyebrow light">{{ $article->category }}</span>
         <h1 class="mb-3">{{ $article->title }}</h1>
-        <div class="d-flex flex-wrap gap-4 small" style="color:#b8bddb">
+        <div class="d-flex flex-wrap gap-4 small" style="color:#bccfe6">
             <span><i class="fa-solid fa-hospital me-1"></i>{{ $h['short_name'] }} Health Desk</span>
             <span><i class="fa-regular fa-calendar me-1"></i>{{ $article->published_at->format('d M Y') }}</span>
             <span><i class="fa-regular fa-clock me-1"></i>{{ $article->readTime() }} min read</span>

@@ -7,7 +7,7 @@
         ['Total Appointments', $stats['total'], 'fa-calendar-days', 'var(--grad)', route('admin.appointments.index')],
         ['Pending Requests', $stats['pending'], 'fa-hourglass-half', 'linear-gradient(135deg,#f7b500,#f59e0b)', route('admin.appointments.index', ['status' => 'pending'])],
         ["Today's Appointments", $stats['today'], 'fa-calendar-day', 'var(--grad-accent)', route('admin.appointments.index', ['date' => today()->toDateString()])],
-        ['Unread Messages', $stats['messages'], 'fa-envelope', 'linear-gradient(135deg,#6366f1,#8b5cf6)', route('admin.messages.index')],
+        ['Unread Messages', $stats['messages'], 'fa-envelope', 'linear-gradient(135deg,#0040a0,#0080b0)', route('admin.messages.index')],
     ] as [$label, $value, $icon, $bg, $link])
         <div class="col-xl-3 col-sm-6">
             <a href="{{ $link }}" class="card-c kpi text-reset">
