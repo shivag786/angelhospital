@@ -24,6 +24,29 @@ return [
         'reg_no' => 'MP-9753',
         // Drop a portrait at public/images/doctor.jpg and it will be used automatically.
         'photo' => 'images/doctor.jpg',
+        'education' => [
+            ['title' => 'MCh (Surgical Oncology)', 'institution' => 'Cancer Institute (WIA), Adyar, Chennai', 'year' => '2017'],
+            ['title' => 'MS (General Surgery)', 'institution' => 'S.S. Medical College, Rewa', 'year' => '2012'],
+            ['title' => 'MBBS', 'institution' => 'G.R. Medical College, Gwalior', 'year' => '2007'],
+        ],
+        'training' => [
+            'Cancer Institute (WIA), Adyar, Chennai',
+            'Tata Memorial Hospital, Mumbai',
+            'HCG, Regency Hospital, Kanpur',
+            'Cancer Hospital & Research Institute, Gwalior',
+        ],
+        'memberships' => ['Association of Surgeons of India', 'Association of Surgical Oncology, India'],
+        'interests' => ['Head & Neck Cancers', 'Gynaecologic Cancers', 'Gastrointestinal Cancers'],
+        'publication' => 'Published a paper in a Dr. M.G.R. medical publication',
+        'expertise' => [
+            ['icon' => 'fa-head-side-cough', 'title' => 'Head & Neck Cancer', 'text' => 'Commando surgery, wide excision, laryngectomy and reconstruction'],
+            ['icon' => 'fa-ribbon', 'title' => 'Breast Cancer', 'text' => 'Breast-conserving surgery, reconstruction and radical mastectomy'],
+            ['icon' => 'fa-lungs', 'title' => 'Thoracic Cancer', 'text' => 'Video-assisted thoracic surgery, lung lobectomy, oesophagectomy and thymoma surgery'],
+            ['icon' => 'fa-bacteria', 'title' => 'Gastrointestinal Cancer', 'text' => 'Laparoscopic colorectal surgery, stomach cancer surgery, Whipple surgery, and major liver and gallbladder resections'],
+            ['icon' => 'fa-venus', 'title' => 'Gynaecologic Cancer', 'text' => 'Minimally invasive surgery and radical resection of ovarian and uterine cancers'],
+            ['icon' => 'fa-droplet', 'title' => 'Genitourinary Cancer', 'text' => 'Kidney tumour surgery, and endoscopic and radical surgery for bladder cancer'],
+            ['icon' => 'fa-bone', 'title' => 'Bone & Soft Tissue Tumours', 'text' => 'Limb-salvage surgery with megaprosthesis'],
+        ],
     ],
 
     'established' => '19 September 2024',

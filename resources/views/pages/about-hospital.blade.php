@@ -36,6 +36,59 @@
     </div>
 </section>
 
+{{-- ================= DOCTOR ================= --}}
+<section class="section pt-0" id="our-doctor">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4" data-aos="fade-right">
+                <div class="side-card text-center">
+                    <div class="about-img mb-4 mx-auto" style="max-width:300px">@include('partials.doctor-photo')</div>
+                    <h4 class="mb-1">{{ $h['doctor']['name'] }}</h4>
+                    <p class="hi text-muted-c mb-1">{{ $h['doctor']['name_hi'] }}</p>
+                    <p class="small fw-semibold text-primary-c">{{ $h['doctor']['degrees'] }}</p>
+                    <p class="small mb-0"><i class="fa-solid fa-briefcase text-accent me-2"></i>{{ $h['doctor']['experience_years'] }}+ years of experience</p>
+                    <a href="{{ route('about') }}" class="btn btn-outline-c w-100 mt-4">View full profile</a>
+                    <a href="{{ route('appointment') }}" class="btn btn-accent w-100 mt-2"><i class="fa-regular fa-calendar-check me-2"></i>Book Appointment</a>
+                </div>
+            </div>
+            <div class="col-lg-8" data-aos="fade-up">
+                <span class="eyebrow">Our doctor</span>
+                <h2 class="section-title">Meet <span>{{ $h['doctor']['name'] }}</span></h2>
+                <p class="text-muted-c">{{ $h['doctor']['title'] }} with a special interest in {{ Str::lower(collect($h['doctor']['interests'])->join(', ', ' and ')) }}.</p>
+
+                <div class="row g-4 mt-1">
+                    <div class="col-md-6">
+                        <h5 class="mb-3"><i class="fa-solid fa-graduation-cap text-accent me-2"></i>Education</h5>
+                        <div class="timeline">
+                            @foreach($h['doctor']['education'] as $e)
+                                <div class="tl-item"><span class="period">{{ $e['year'] }}</span><h6>{{ $e['title'] }}</h6><div class="inst">{{ $e['institution'] }}</div></div>
+                            @endforeach
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="mb-3"><i class="fa-solid fa-hospital text-accent me-2"></i>Training &amp; Experience</h5>
+                        <ul class="check-list small">
+                            @foreach($h['doctor']['training'] as $item)<li>{{ $item }}</li>@endforeach
+                        </ul>
+                        <h5 class="mt-4 mb-3"><i class="fa-solid fa-certificate text-accent me-2"></i>Memberships &amp; Publication</h5>
+                        <ul class="check-list small">
+                            @foreach($h['doctor']['memberships'] as $item)<li>Member, {{ $item }}</li>@endforeach
+                            <li>{{ $h['doctor']['publication'] }}</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4 mb-3"><i class="fa-solid fa-hand-holding-medical text-accent me-2"></i>Treatments &amp; Expertise</h5>
+                <div class="row g-3">
+                    @foreach($h['doctor']['expertise'] as $x)
+                        <div class="col-md-6"><div class="why-item h-100"><div class="ic"><i class="fa-solid {{ $x['icon'] }}"></i></div><div><h6 class="mb-1">{{ $x['title'] }}</h6><p class="small text-muted-c mb-0">{{ $x['text'] }}</p></div></div></div>
+                    @endforeach
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 {{-- ================= INFRASTRUCTURE ================= --}}
 <section class="section bg-soft" id="infrastructure">
     <div class="container">
