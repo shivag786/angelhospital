@@ -44,30 +44,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: .5 });
     counters.forEach((c) => io.observe(c));
 
+    // Homepage banner slider
+    if (window.Swiper && document.querySelectorAll('.home-banner .swiper-slide').length > 1) {
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        new Swiper('.home-banner', {
+            loop: true,
+            speed: 700,
+            autoplay: calm ? false : { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true },
+            pagination: { el: '.home-banner .swiper-pagination', clickable: true },
+        });
+    }
+
     // Testimonial slider
     if (window.Swiper && document.querySelector('.testi-swiper')) {
         new Swiper('.testi-swiper', {
             loop: document.querySelectorAll('.testi-swiper .swiper-slide').length > 3,
             spaceBetween: 24,
             autoplay: { delay: 5000, disableOnInteraction: false },
-            pagination: { el: '.swiper-pagination', clickable: true },
+            pagination: { el: '.testi-swiper .swiper-pagination', clickable: true },
             breakpoints: { 0: { slidesPerView: 1 }, 768: { slidesPerView: 2 }, 1200: { slidesPerView: 3 } },
         });
-    }
-
-    // Typewriter in hero
-    const tw = document.querySelector('[data-typewriter]');
-    if (tw) {
-        const words = JSON.parse(tw.dataset.typewriter);
-        let w = 0, i = 0, del = false;
-        const loop = () => {
-            const word = words[w];
-            tw.textContent = word.substring(0, i);
-            if (!del && i++ === word.length) { del = true; return setTimeout(loop, 1600); }
-            if (del && i-- === 0) { del = false; w = (w + 1) % words.length; }
-            setTimeout(loop, del ? 45 : 90);
-        };
-        loop();
     }
 
     // Prevent double form submissions

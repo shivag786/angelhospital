@@ -47,6 +47,7 @@ Route::prefix('admin')->group(function () {
         Route::patch('/messages/{message}', [Admin\MessageController::class, 'toggle'])->name('messages.toggle');
         Route::delete('/messages/{message}', [Admin\MessageController::class, 'destroy'])->name('messages.destroy');
 
+        Route::resource('banners', Admin\BannerController::class)->except('show');
         Route::resource('articles', Admin\ArticleController::class)->except('show');
         Route::resource('specialities', Admin\SpecialityController::class)->except('show');
 

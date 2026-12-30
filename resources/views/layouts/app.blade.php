@@ -17,7 +17,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=13" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=15" rel="stylesheet">
     @stack('styles')
 </head>
 <body>
@@ -184,18 +184,18 @@
     <a href="https://wa.me/{{ $h['whatsapp'] }}?text={{ urlencode('Hello, I would like to book an appointment with Dr. Vinod Mudgal.') }}" target="_blank" rel="noopener" class="fa-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 </div>
 
-{{-- Mobile bottom bar --}}
-<nav class="mobile-bar">
-    <a href="tel:+91{{ $h['phones'][0] }}"><i class="fa-solid fa-phone"></i>Call Now</a>
-    <a href="{{ route('appointment') }}" class="book"><i class="fa-regular fa-calendar-check"></i>Book</a>
-    <a href="{{ route('specialities') }}"><i class="fa-solid fa-ribbon"></i>Treatments</a>
-    <a href="{{ route('contact') }}"><i class="fa-solid fa-location-dot"></i>Location</a>
+{{-- Mobile quick actions (2 x 2) --}}
+<nav class="mobile-bar" aria-label="Quick actions">
+    <a href="tel:+91{{ $h['phones'][1] ?? $h['phones'][0] }}" class="emergency"><i class="fa-solid fa-truck-medical"></i><span>Emergency &amp; Helpline</span></a>
+    <a href="{{ route('appointment') }}"><i class="fa-regular fa-calendar-check"></i><span>Book an Appointment</span></a>
+    <a href="{{ route('about') }}"><i class="fa-solid fa-user-doctor"></i><span>Meet the Doctor</span></a>
+    <a href="https://wa.me/{{ $h['whatsapp'] }}?text={{ urlencode('Hello, I would like to share my medical reports for an opinion.') }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i><span>Share Your Reports</span></a>
 </nav>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="{{ asset('js/main.js') }}?v=5"></script>
+<script src="{{ asset('js/main.js') }}?v=7"></script>
 @stack('scripts')
 </body>
 </html>

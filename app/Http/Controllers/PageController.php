@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Appointment;
 use App\Models\Article;
+use App\Models\Banner;
 use App\Models\Experience;
 use App\Models\Faq;
 use App\Models\Speciality;
@@ -14,6 +15,7 @@ class PageController extends Controller
     public function home()
     {
         return view('pages.home', [
+            'banners' => Banner::active()->get(),
             'specialities' => Speciality::active()->get(),
             'testimonials' => Testimonial::approved()->take(9)->get(),
             'faqs' => Faq::orderBy('sort_order')->take(5)->get(),

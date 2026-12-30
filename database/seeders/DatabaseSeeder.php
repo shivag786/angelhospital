@@ -24,7 +24,7 @@ class DatabaseSeeder extends Seeder
         $this->seedExperiences();
         $this->seedFaqs();
         $this->seedTestimonials();
-        $this->call(ArticleSeeder::class);
+        $this->call([ArticleSeeder::class, BannerSeeder::class]);
     }
 
     private function seedSpecialities(): void

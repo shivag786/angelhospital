@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <link href="{{ asset('css/style.css') }}?v=13" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}?v=14" rel="stylesheet">
     <style>
         body { background: #f0f7fa; font-size: 14.5px; padding-bottom: 0; }
         .sidebar { width: 250px; position: fixed; top: 0; bottom: 0; left: 0; overflow-y: auto; background: var(--primary-dark); color: #bccfe6; padding: 24px 16px; z-index: 1040; transition: .3s; }
@@ -44,6 +44,7 @@
         <a class="nav-link {{ request()->routeIs('admin.messages.*') ? 'active' : '' }}" href="{{ route('admin.messages.index') }}"><i class="fa-regular fa-envelope"></i> Messages @if($unread)<span class="badge bg-danger rounded-pill">{{ $unread }}</span>@endif</a>
         <a class="nav-link {{ request()->routeIs('admin.testimonials.*') ? 'active' : '' }}" href="{{ route('admin.testimonials.index') }}"><i class="fa-regular fa-star"></i> Testimonials @if($reviewCount)<span class="badge bg-warning text-dark rounded-pill">{{ $reviewCount }}</span>@endif</a>
         <small class="text-uppercase px-3 mt-3 mb-1 opacity-50" style="font-size:.7rem;letter-spacing:.1em">Website Content</small>
+        <a class="nav-link {{ request()->routeIs('admin.banners.*') ? 'active' : '' }}" href="{{ route('admin.banners.index') }}"><i class="fa-regular fa-images"></i> Homepage Banners</a>
         <a class="nav-link {{ request()->routeIs('admin.articles.*') ? 'active' : '' }}" href="{{ route('admin.articles.index') }}"><i class="fa-regular fa-newspaper"></i> Health Articles</a>
         <a class="nav-link {{ request()->routeIs('admin.specialities.*') ? 'active' : '' }}" href="{{ route('admin.specialities.index') }}"><i class="fa-solid fa-ribbon"></i> Specialities</a>
         <a class="nav-link {{ request()->routeIs('admin.faqs.*') ? 'active' : '' }}" href="{{ route('admin.faqs.index') }}"><i class="fa-regular fa-circle-question"></i> FAQs</a>

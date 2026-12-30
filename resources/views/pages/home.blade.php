@@ -4,16 +4,51 @@
 
 @section('content')
 
+{{-- ================= BANNER SLIDER ================= --}}
+@include('partials.home-banner')
+
+{{-- ================= ABOUT DOCTOR ================= --}}
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="about-img-wrap">
+                    <div class="about-img">@include('partials.doctor-photo')</div>
+                    <div class="exp-badge"><strong data-count="{{ $h['doctor']['experience_years'] }}" data-suffix="+">0</strong><span>Years of<br>surgical excellence</span></div>
+                </div>
+            </div>
+            <div class="col-lg-7 ps-lg-5" data-aos="fade-left">
+                <span class="eyebrow">Meet your surgeon</span>
+                <h2 class="section-title">{{ $h['doctor']['name'] }}, trained at India's <span>finest</span> cancer centres</h2>
+                <p class="fw-semibold text-primary-c mb-1">{{ $h['doctor']['degrees'] }}</p>
+                <p class="hi text-muted-c small mb-3">{{ $h['doctor']['name_hi'] }}, कैंसर विशेषज्ञ</p>
+                <p class="text-muted-c">
+                    A surgical oncologist with more than {{ $h['doctor']['experience_years'] }} years of experience, Dr. Mudgal brings
+                    big-city cancer expertise to the Gwalior-Chambal region, with personal attention for every patient from the first visit to follow-up.
+                </p>
+                <div class="inst-cards">
+                    <div class="inst-card"><i class="fa-solid fa-graduation-cap"></i><strong>Cancer Institute (WIA)</strong><span>MCh, Adyar, Chennai</span></div>
+                    <div class="inst-card"><i class="fa-solid fa-hospital"></i><strong>Tata Memorial Hospital</strong><span>Training, Mumbai</span></div>
+                    <div class="inst-card"><i class="fa-solid fa-building-columns"></i><strong>Apollo Hospital</strong><span>Sr. Consultant, Gwalior</span></div>
+                </div>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ route('about') }}" class="btn btn-primary-c">Full Profile <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                    <a href="{{ route('appointment') }}" class="btn btn-outline-c">Consult Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 {{-- ================= HERO ================= --}}
 <section class="hero">
     <div class="container">
         <div class="row align-items-center g-5">
             <div class="col-lg-6" data-aos="fade-up">
-                <div class="hero-chip"><b>New</b> Advanced cancer surgery now in Gwalior</div>
-                <h1>Advanced cancer care, <em class="scribble">closer to home<svg viewBox="0 0 300 18" preserveAspectRatio="none"><path d="M3 13 C 80 3, 160 3, 297 10" stroke="#e00070" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em>.</h1>
+                <h1>Advanced cancer surgery, <span class="text-nowrap"><em class="scribble">closer to home<svg viewBox="0 0 300 18" preserveAspectRatio="none"><path d="M3 13 C 80 3, 160 3, 297 10" stroke="#e00070" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em>.</span></h1>
                 <p class="hi-name hi mb-2">{{ $h['name_hi'] }}</p>
                 <p class="lead">
-                    Expert surgery and complete treatment for <strong class="text-primary-c" data-typewriter='["head & neck cancer","breast cancer","stomach & GI cancer","gynaecological cancer","lung & chest cancer"]'>head &amp; neck cancer</strong>,
+                    Expert surgery and complete treatment for <strong class="text-primary-c">head &amp; neck, breast, stomach &amp; GI, gynaecological, and lung &amp; chest cancers</strong>,
                     led by {{ $h['doctor']['name'] }}, MCh Surgical Oncology (Cancer Institute WIA, Adyar).
                 </p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
@@ -148,39 +183,6 @@
                     <div class="quick-card"><div class="ic"><i class="fa-solid {{ $f['icon'] }}"></i></div><h5>{{ $f['title'] }}</h5><p class="mb-0">{{ $f['text'] }}</p></div>
                 </div>
             @endforeach
-        </div>
-    </div>
-</section>
-
-{{-- ================= ABOUT DOCTOR ================= --}}
-<section class="section">
-    <div class="container">
-        <div class="row align-items-center g-5">
-            <div class="col-lg-5" data-aos="fade-right">
-                <div class="about-img-wrap">
-                    <div class="about-img">@include('partials.doctor-photo')</div>
-                    <div class="exp-badge"><strong data-count="{{ $h['doctor']['experience_years'] }}" data-suffix="+">0</strong><span>Years of<br>surgical excellence</span></div>
-                </div>
-            </div>
-            <div class="col-lg-7 ps-lg-5" data-aos="fade-left">
-                <span class="eyebrow">Meet your surgeon</span>
-                <h2 class="section-title">{{ $h['doctor']['name'] }}, trained at India's <span>finest</span> cancer centres</h2>
-                <p class="fw-semibold text-primary-c mb-1">{{ $h['doctor']['degrees'] }}</p>
-                <p class="hi text-muted-c small mb-3">{{ $h['doctor']['name_hi'] }}, कैंसर विशेषज्ञ</p>
-                <p class="text-muted-c">
-                    A surgical oncologist with more than {{ $h['doctor']['experience_years'] }} years of experience, Dr. Mudgal brings
-                    big-city cancer expertise to the Gwalior-Chambal region, with personal attention for every patient from the first visit to follow-up.
-                </p>
-                <div class="inst-cards">
-                    <div class="inst-card"><i class="fa-solid fa-graduation-cap"></i><strong>Cancer Institute (WIA)</strong><span>MCh, Adyar, Chennai</span></div>
-                    <div class="inst-card"><i class="fa-solid fa-hospital"></i><strong>Tata Memorial Hospital</strong><span>Training, Mumbai</span></div>
-                    <div class="inst-card"><i class="fa-solid fa-building-columns"></i><strong>Apollo Hospital</strong><span>Sr. Consultant, Gwalior</span></div>
-                </div>
-                <div class="d-flex flex-wrap gap-3">
-                    <a href="{{ route('about') }}" class="btn btn-primary-c">Full Profile <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
-                    <a href="{{ route('appointment') }}" class="btn btn-outline-c">Consult Now</a>
-                </div>
-            </div>
         </div>
     </div>
 </section>
