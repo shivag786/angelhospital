@@ -41,7 +41,7 @@
 </section>
 
 {{-- ================= HERO ================= --}}
-<section class="hero">
+<section class="hero d-none">
     <div class="container">
         <div class="row align-items-center g-5">
             <div class="col-lg-6" data-aos="fade-up">
